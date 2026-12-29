@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.swp
+.env
+.venv/
+node_modules/
+
+# Local reference downloads / scratch crops.  The build reads its data from
+# src/data and assets/, so these third-party reference files are not needed.
+ref/
